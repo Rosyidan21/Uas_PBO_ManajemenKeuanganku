@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.manajemenkeuanganku">
+
+    <application
+        android:name=".MyApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ManajemenKeuanganku">
+
+        <!-- ===== SPLASH (HALAMAN AWAL) ===== -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ===== LOGIN ===== -->
+        <activity
+            android:name=".ui.autentikasi.LoginActivity"
+            android:exported="false" />
+
+        <!-- ===== REGISTER ===== -->
+        <activity
+            android:name=".ui.autentikasi.RegisterActivity"
+            android:exported="false" />
+
+        <!-- ===== MAIN ===== -->
+        <activity
+            android:name=".ui.utama.MainActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
